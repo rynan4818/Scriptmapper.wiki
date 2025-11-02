@@ -186,24 +186,24 @@ ScriptMapperでは、譜面のブックマーク欄に特定のコマンドを�
 
 #### その他のトランジション
 
-  * **`rot[n],[o],[ease]`** (または `rot_[n]_[o]_[ease]`)
+  * **`rot[n]_[o],[ease]`** (または `rot[n],[o],[ease]`)
 
       * `start` から `end` へ直線補間しつつ、**円軌道**を描くように回転させます。
       * `[n]`, `[o]`, `[ease]` の各パラメータは、カンマ（`,`）またはアンダースコア（`_`）のどちらで区切っても認識されます。
       * `[n]` は回転数（+で反時計回り, -で時計回り）。
       * `[o]` は回転中心のZオフセット（デフォルト0）。
       * `[ease]` はイージング関数名（省略可能）。
-      * 例: `center,side,rot,1,0,easeInSine` または `center,side,rot_1_0_easeInSine`
+      * 例: `center3,side3,rot1_0,ISine` または `center3,side3,rot1,0,ISine`
 
-  * **`vib[param],[ease]`** (または `vib_[param]_[ease]`)
+  * **`vib[param],[ease]`**
 
       * `start` から `end` へ補間しつつ、**振動(Vibro)** を加えます。
       * パラメータはカンマ（`,`）またはアンダースコア（`_`）で区切ることができます。
       * `[param]` は振動の周期（BPM基準）。
       * `[ease]` は *startからendへの移動* に適用されるイージング関数名（省略可能）。
-      * 例: `center,side,vib,0.25,easeOutQuad` または `center,side,vib_0.25_easeOutQuad`
+      * 例: `center3,side3,vib1/2,OQuad` または `center3,side3,vib0.5,OQuad`
 
-  * **`rvib[name],[st],[sp],[pos],[rot],[ease]`** (または `rvib_[name]_[st]...`)
+  * **`rvib_[name],[st],[sp],[pos],[rot],[ease]`** (または `rvib,[name],[st]...`)
 
       * `start` から `end` へ補間しつつ、**リアルなプリセット手ブレ(Shake)** を加えます。
       * パラメータはカンマ（`,`）またはアンダースコア（`_`）で区切ることができます。
