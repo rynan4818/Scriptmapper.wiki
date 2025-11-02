@@ -134,6 +134,9 @@ ScriptMapperでは、譜面のブックマーク欄に特定のコマンドを�
 
   * **省略形**: `InSine` は `ISine`、`OutSine` は `OSine`、`InOutSine` は `IOSine` のように、`In/Out/InOut` を `I/O/IO` に省略できます。
   * **数値指定**: `In[P]`, `Out[P]`, `InOut[P]` (Pは1以上の数値) の形式で次数を直接指定することも可能です。 (例: `I2.5`, `O4`, `IO1.5`)
+    * easeInグラフ: https://www.desmos.com/calculator/vxjktasjze
+    * easeOutグラフ: https://www.desmos.com/calculator/h2nemthhe3
+    * easeInOutグラフ (0.5までは赤、0.5以降は青): https://www.desmos.com/calculator/2rtsuth6m2
 
 **使用可能なイージング一覧** (参考: [https://easings.net/ja](https://easings.net/ja))
 
