@@ -110,9 +110,10 @@ ScriptMapperでは、譜面のブックマーク欄に特定のコマンドを�
       * 非常に複雑な円運動（回転）を生成します。
       * `[r1],[h1],[s1]` と `[r2],[h2],[s2]` は、それぞれ開始時と終了時のカメラの (r：回転半径, h：高さ, s：Z軸回転[画角の傾き]) を示します。
       * `[a]` はカメラ注視点の垂直高さ、`[o]` はカメラ回転中心と注視点のZ[前後方向]オフセット、`[j]` は開始角度オフセット（度）、`[w]` は総回転角度（度）です。
-      * 詳細な説明は[rotate 拡張パラメータ](https://github.com/hibit-at/Scriptmapper/wiki/Advanced-Document#rotate-%E6%8B%A1%E5%BC%B5%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF)を参照
+      * 詳細な説明は[rotate 拡張パラメータ](https://github.com/hibit-at/Scriptmapper/wiki/Advanced-Document#rotate-%E6%8B%A1%E5%BC%B5%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF)や以下の画像を参照
       * 最後にイージング関数名（例: `ISine`）を指定できます。
       * 例: `rotate3,2,1.5,0,0,0,360` （半径3, 高さ2で、高さ1.5の点を中心に360度回転）
+      <img width="1163" height="756" alt="rotateコマンドの画像説明" src="https://github.com/user-attachments/assets/c8004a1a-8eaf-440e-afcd-72a005569229" />
 
   * **`vibro[param]`**
 
