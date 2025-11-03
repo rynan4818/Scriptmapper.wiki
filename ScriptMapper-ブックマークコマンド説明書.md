@@ -125,6 +125,7 @@ ScriptMapperでは、譜面のブックマーク欄に特定のコマンドを�
 
       * `script` フォルダ内にある `[スクリプト名].json` ファイルを読み込みます。
       * JSON内のカメラワークデータを、このブックマークのデュレーションに合わせて時間伸縮して挿入します。
+      * [Blender2ScriptMapper](https://github.com/rynan4818/blender2ScriptMapper)を使用してBlenderで製作したカメラワークを挿入して使用を想定
 
 -----
 
