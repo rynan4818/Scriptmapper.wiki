@@ -1,6 +1,6 @@
 ## 📖 ScriptMapper ブックマークコマンド説明書
 
-譜面のブックマーク名にコマンドを書くと、ScriptMapperがカメラワークを生成します。導入や書き出しの手順は [ScriptMapper Wiki Home](https://github.com/rynan4818/Scriptmapper/wiki) を参照してください。
+譜面のブックマーク名にコマンドを書くと、ScriptMapperがカメラワークを生成します。
 
 ### 1\. ブックマークの基本構文
 
